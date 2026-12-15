@@ -25,6 +25,23 @@ Every spec carries the same [standing rules](RULES.md): a one-word name, an "Ins
 
 <!-- SHOWCASE-START -->
 
+### Tressloom (2026-12-15)
+
+> Grow thousands of glowing strands on any form and comb, cut and curl them by hand, by voice or with a paired phone; they move with real physics, sing like plucked strings, and become a shareable portrait or loop.
+
+Spec: [maximusmaximus/tressloom](https://github.com/maximusmaximus/tressloom) · version 0.1.0 · build status: Not built yet
+
+| Module | What it does |
+| --- | --- |
+| **Ground** | Pick or import a form and paint the zones where strands grow and how they flow (camera). |
+| **Groom** | Grow strands and sculpt them with comb, cut, curl and puff brushes and live physics, best on desktop with a paired phone (gyro, touch, camera). |
+| **Ask** | Say or type what to change; it shows the target first, then acts or asks (on-device speech). |
+| **Strum** | Every strand is a plucked string: comb to play, breathe to blow wind, record a loop (mic, gyro). |
+| **Portrait** | Light and frame the groom as a still or loop and share a card with an OG image (gyro). |
+| **Vault** | Keep locks, styles and tunings, export .tress bundles and curves, and sync with Google sign-in. |
+
+**Inspired by:** [vibegameengine/mesh-2-hair](https://github.com/vibegameengine/mesh-2-hair) (strands: strand curves grown from painted zones and root-flow markers, sculpt brushes and live inextensible strand physics on WebGPU); [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) (voice: talking to the screen with on-device speech, a show-me pointer before acting, and asking when confidence is low); [current/matter](https://github.com/current/matter) (remote: pairing a phone or browser with a link as a companion surface, and questions shown first as lettered answer cards).
+
 ### Duskloom (2026-12-14)
 
 > Draw, upload or snap a character and it becomes a pixel sprite, a puppet that follows your face and tilt, a soundtrack grown from its colours and your voice, and a dusk city you swing through with a paired phone.

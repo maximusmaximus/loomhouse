@@ -6,7 +6,49 @@ Every spec this hub has generated, newest first. One entry per spec, with the da
 
 | Date | Spec | Concept | Inspired by | Build status |
 | --- | --- | --- | --- | --- |
+| 2026-12-15 | [Tressloom](https://github.com/maximusmaximus/tressloom) | Grow thousands of glowing strands on any form and comb, cut and curl them by hand, by voice or with a paired phone; they move with real physics, sing like plucked strings, and become a shareable portrait or loop. | [vibegameengine/mesh-2-hair](https://github.com/vibegameengine/mesh-2-hair)<br>[EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive)<br>[current/matter](https://github.com/current/matter) | Not built yet |
 | 2026-12-14 | [Duskloom](https://github.com/maximusmaximus/duskloom) | Draw, upload or snap a character and it becomes a pixel sprite, a puppet that follows your face and tilt, a soundtrack grown from its colours and your voice, and a dusk city you swing through with a paired phone. | [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft)<br>[shino369/live2d-from-image](https://github.com/shino369/live2d-from-image)<br>[earthtojake/swingverse](https://github.com/earthtojake/swingverse) | Not built yet |
+
+---
+
+## 2026-12-15: Tressloom
+
+> Grow thousands of glowing strands on any form and comb, cut and curl them by hand, by voice or with a paired phone; they move with real physics, sing like plucked strings, and become a shareable portrait or loop.
+
+| | |
+| --- | --- |
+| Spec repo | [maximusmaximus/tressloom](https://github.com/maximusmaximus/tressloom) |
+| Spec version | 0.1.0 |
+| Source of the day | Top Product Research daily list, 2026-12-15 |
+| Build status | Not built yet |
+
+### Inspired by
+
+| Repo | One word | What we took from it |
+| --- | --- | --- |
+| [vibegameengine/mesh-2-hair](https://github.com/vibegameengine/mesh-2-hair) | **Strands** | Strand curves grown from painted zones and root-flow markers, sculpt brushes and live inextensible strand physics on WebGPU. |
+| [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) | **Voice** | Talking to the screen with on-device speech, a show-me pointer before acting, and asking when confidence is low. |
+| [current/matter](https://github.com/current/matter) | **Remote** | Pairing a phone or browser with a link as a companion surface, and questions shown first as lettered answer cards. |
+
+Also reviewed that day and not used:
+
+- [saadkamal/opensky](https://github.com/saadkamal/opensky): Not an art, music or design project; its voice idea is covered by localdive.
+- [icodehq/opensky](https://github.com/icodehq/opensky): Not an art, music or design project.
+
+### Modules
+
+| Module | What it does |
+| --- | --- |
+| **Ground** | Pick or import a form and paint the zones where strands grow and how they flow (camera). |
+| **Groom** | Grow strands and sculpt them with comb, cut, curl and puff brushes and live physics, best on desktop with a paired phone (gyro, touch, camera). |
+| **Ask** | Say or type what to change; it shows the target first, then acts or asks (on-device speech). |
+| **Strum** | Every strand is a plucked string: comb to play, breathe to blow wind, record a loop (mic, gyro). |
+| **Portrait** | Light and frame the groom as a still or loop and share a card with an OG image (gyro). |
+| **Vault** | Keep locks, styles and tunings, export .tress bundles and curves, and sync with Google sign-in. |
+
+### Builds
+
+Not built yet. When a coding agent builds this spec, it adds a row to the spec's [BUILT.md](https://github.com/maximusmaximus/tressloom/blob/main/BUILT.md) and this index picks it up.
 
 ---
 

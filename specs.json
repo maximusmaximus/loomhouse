@@ -6,6 +6,70 @@
   },
   "specs": [
     {
+      "date": "2026-12-15",
+      "name": "Tressloom",
+      "repo": "maximusmaximus/tressloom",
+      "specVersion": "0.1.0",
+      "concept": "Grow thousands of glowing strands on any form and comb, cut and curl them by hand, by voice or with a paired phone; they move with real physics, sing like plucked strings, and become a shareable portrait or loop.",
+      "source": "Top Product Research daily list, 2026-12-15",
+      "inspiredBy": [
+        {
+          "repo": "vibegameengine/mesh-2-hair",
+          "word": "Strands",
+          "took": "Strand curves grown from painted zones and root-flow markers, sculpt brushes and live inextensible strand physics on WebGPU."
+        },
+        {
+          "repo": "EschatiaLabs/localdive",
+          "word": "Voice",
+          "took": "Talking to the screen with on-device speech, a show-me pointer before acting, and asking when confidence is low."
+        },
+        {
+          "repo": "current/matter",
+          "word": "Remote",
+          "took": "Pairing a phone or browser with a link as a companion surface, and questions shown first as lettered answer cards."
+        }
+      ],
+      "alsoReviewed": [
+        {
+          "name": "A voice or text desktop-control agent",
+          "repo": "saadkamal/opensky",
+          "why": "Not an art, music or design project; its voice idea is covered by localdive."
+        },
+        {
+          "name": "An early computer-use runtime",
+          "repo": "icodehq/opensky",
+          "why": "Not an art, music or design project."
+        }
+      ],
+      "modules": [
+        {
+          "name": "Ground",
+          "summary": "Pick or import a form and paint the zones where strands grow and how they flow (camera)."
+        },
+        {
+          "name": "Groom",
+          "summary": "Grow strands and sculpt them with comb, cut, curl and puff brushes and live physics, best on desktop with a paired phone (gyro, touch, camera)."
+        },
+        {
+          "name": "Ask",
+          "summary": "Say or type what to change; it shows the target first, then acts or asks (on-device speech)."
+        },
+        {
+          "name": "Strum",
+          "summary": "Every strand is a plucked string: comb to play, breathe to blow wind, record a loop (mic, gyro)."
+        },
+        {
+          "name": "Portrait",
+          "summary": "Light and frame the groom as a still or loop and share a card with an OG image (gyro)."
+        },
+        {
+          "name": "Vault",
+          "summary": "Keep locks, styles and tunings, export .tress bundles and curves, and sync with Google sign-in."
+        }
+      ],
+      "builds": []
+    },
+    {
       "date": "2026-12-14",
       "name": "Duskloom",
       "repo": "maximusmaximus/duskloom",
