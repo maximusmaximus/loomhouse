@@ -1,0 +1,27 @@
+{
+  "name": "loomhouse",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A hub of reusable app-spec patterns for art, music and design experiences, and an index of every spec made from them.",
+  "license": "MIT",
+  "scripts": {
+    "lint": "markdownlint-cli2",
+    "render": "node scripts/render.mjs",
+    "check:hub": "node scripts/check-hub.mjs",
+    "check": "npm run lint && npm run check:hub",
+    "check:offline": "npm run lint && node scripts/check-hub.mjs --offline",
+    "new-spec": "node scripts/new-spec.mjs",
+    "add-spec": "node scripts/add-spec.mjs",
+    "sync": "node scripts/sync-built.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "^0.24.2"
+  },
+  "overrides": {
+    "katex": "^0.19.1"
+  }
+}

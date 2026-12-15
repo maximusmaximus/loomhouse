@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "hub": {
+    "name": "Loomhouse",
+    "repo": "maximusmaximus/loomhouse"
+  },
+  "specs": [
+    {
+      "date": "2026-12-14",
+      "name": "Duskloom",
+      "repo": "maximusmaximus/duskloom",
+      "specVersion": "0.1.1",
+      "concept": "Draw, upload or snap a character and it becomes a pixel sprite, a puppet that follows your face and tilt, a soundtrack grown from its colours and your voice, and a dusk city you swing through with a paired phone.",
+      "source": "Top Product Research daily list, 2026-12-14",
+      "inspiredBy": [
+        {
+          "repo": "cayden970207/nb3-pixel-character-craft",
+          "word": "Sprites",
+          "took": "Pose-driven pixel characters, grid extraction and auto-mirrored sprite sheets."
+        },
+        {
+          "repo": "shino369/live2d-from-image",
+          "word": "Puppets",
+          "took": "Turning one illustration into a rigged, expressive avatar with motion checks."
+        },
+        {
+          "repo": "earthtojake/swingverse",
+          "word": "Swinging",
+          "took": "A painted, shader-lit city at sunset that you move through with momentum."
+        }
+      ],
+      "alsoReviewed": [
+        {
+          "name": "A self-hosted metasearch engine for AI agents",
+          "why": "Not an art, music or design project."
+        },
+        {
+          "name": "A guide to running a local coding model",
+          "why": "Not an art, music or design project."
+        }
+      ],
+      "modules": [
+        {
+          "name": "Atelier",
+          "summary": "Draw, upload or snap a character and get a clean pixel sprite sheet (camera)."
+        },
+        {
+          "name": "Puppet",
+          "summary": "Rig the character so it blinks, turns its head and follows you (camera, gyro)."
+        },
+        {
+          "name": "Score",
+          "summary": "Grow a generative soundtrack from the character's colours and your voice (mic, motion)."
+        },
+        {
+          "name": "Skyline",
+          "summary": "Swing the character through a painted city at sunset, best on desktop with a paired phone (gyro, touch)."
+        },
+        {
+          "name": "Postcard",
+          "summary": "Freeze a moment into a shareable card, still or loop, with an OG image."
+        },
+        {
+          "name": "Vault",
+          "summary": "Keep, reuse, export and sync everything, with Google sign-in for the cloud."
+        }
+      ],
+      "builds": []
+    }
+  ]
+}

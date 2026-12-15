@@ -1,0 +1,35 @@
+name: sync-built
+
+# Refresh build status in specs.json from each spec's BUILT.md.
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Pull build rows from every spec
+        run: npm run sync
+      - name: Verify
+        run: npm run check
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit changes
+        run: |
+          if git diff --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add specs.json SPECS.md README.md
+          git commit -m "Sync build status from spec repos"
+          git push
