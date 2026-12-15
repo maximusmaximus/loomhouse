@@ -129,7 +129,17 @@
           "summary": "Keep, reuse, export and sync everything, with Google sign-in for the cloud."
         }
       ],
-      "builds": []
+      "builds": [
+        {
+          "name": "Emberloom",
+          "specVersion": "0.1.1",
+          "repo": "https://github.com/maximusmaximus/emberloom",
+          "liveUrl": "https://maximusmaximus.github.io/emberloom/",
+          "status": "Building",
+          "date": "2026-12-14",
+          "ci": "https://github.com/maximusmaximus/emberloom/actions/runs/49481416593"
+        }
+      ]
     }
   ]
 }

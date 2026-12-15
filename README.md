@@ -46,7 +46,7 @@ Spec: [maximusmaximus/tressloom](https://github.com/maximusmaximus/tressloom) ·
 
 > Draw, upload or snap a character and it becomes a pixel sprite, a puppet that follows your face and tilt, a soundtrack grown from its colours and your voice, and a dusk city you swing through with a paired phone.
 
-Spec: [maximusmaximus/duskloom](https://github.com/maximusmaximus/duskloom) · version 0.1.1 · build status: Not built yet
+Spec: [maximusmaximus/duskloom](https://github.com/maximusmaximus/duskloom) · version 0.1.1 · build status: Building
 
 | Module | What it does |
 | --- | --- |

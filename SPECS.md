@@ -7,7 +7,7 @@ Every spec this hub has generated, newest first. One entry per spec, with the da
 | Date | Spec | Concept | Inspired by | Build status |
 | --- | --- | --- | --- | --- |
 | 2026-12-15 | [Tressloom](https://github.com/maximusmaximus/tressloom) | Grow thousands of glowing strands on any form and comb, cut and curl them by hand, by voice or with a paired phone; they move with real physics, sing like plucked strings, and become a shareable portrait or loop. | [vibegameengine/mesh-2-hair](https://github.com/vibegameengine/mesh-2-hair)<br>[EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive)<br>[current/matter](https://github.com/current/matter) | Not built yet |
-| 2026-12-14 | [Duskloom](https://github.com/maximusmaximus/duskloom) | Draw, upload or snap a character and it becomes a pixel sprite, a puppet that follows your face and tilt, a soundtrack grown from its colours and your voice, and a dusk city you swing through with a paired phone. | [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft)<br>[shino369/live2d-from-image](https://github.com/shino369/live2d-from-image)<br>[earthtojake/swingverse](https://github.com/earthtojake/swingverse) | Not built yet |
+| 2026-12-14 | [Duskloom](https://github.com/maximusmaximus/duskloom) | Draw, upload or snap a character and it becomes a pixel sprite, a puppet that follows your face and tilt, a soundtrack grown from its colours and your voice, and a dusk city you swing through with a paired phone. | [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft)<br>[shino369/live2d-from-image](https://github.com/shino369/live2d-from-image)<br>[earthtojake/swingverse](https://github.com/earthtojake/swingverse) | Building |
 
 ---
 
@@ -61,7 +61,7 @@ Not built yet. When a coding agent builds this spec, it adds a row to the spec's
 | Spec repo | [maximusmaximus/duskloom](https://github.com/maximusmaximus/duskloom) |
 | Spec version | 0.1.1 |
 | Source of the day | Top Product Research daily list, 2026-12-14 |
-| Build status | Not built yet |
+| Build status | Building |
 
 ### Inspired by
 
@@ -89,4 +89,6 @@ Also reviewed that day and not used:
 
 ### Builds
 
-Not built yet. When a coding agent builds this spec, it adds a row to the spec's [BUILT.md](https://github.com/maximusmaximus/duskloom/blob/main/BUILT.md) and this index picks it up.
+| Built tool | Spec version | Repo | Live | Status | Date | CI |
+| --- | --- | --- | --- | --- | --- | --- |
+| Emberloom | 0.1.1 | [maximusmaximus/emberloom](https://github.com/maximusmaximus/emberloom) | [live](https://maximusmaximus.github.io/emberloom/) | Building | 2026-12-14 | [CI run](https://github.com/maximusmaximus/emberloom/actions/runs/49481416593) |
