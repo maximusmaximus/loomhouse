@@ -6,8 +6,50 @@ Every spec this hub has generated, newest first. One entry per spec, with the da
 
 | Date | Spec | Concept | Inspired by | Build status |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | [Phaseloom](https://github.com/maximusmaximus/phaseloom) | Draw lines that become looping voices, accept answering lines a companion sketches in your own hand, let the loops drift in and out of phase, and check every alignment for clashes before you perform and share the take. | [TianyuCodings/NanoSkydive](https://github.com/TianyuCodings/NanoSkydive)<br>[deonmenezes/hinge-skillAll](https://github.com/deonmenezes/hinge-skillAll)<br>[builtin-pb/Lachesis](https://github.com/builtin-pb/Lachesis) | Not built yet |
 | 2026-12-15 | [Tressloom](https://github.com/maximusmaximus/tressloom) | Grow thousands of glowing strands on any form and comb, cut and curl them by hand, by voice or with a paired phone; they move with real physics, sing like plucked strings, and become a shareable portrait or loop. | [vibegameengine/mesh-2-hair](https://github.com/vibegameengine/mesh-2-hair)<br>[EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive)<br>[current/matter](https://github.com/current/matter) | Not built yet |
 | 2026-12-14 | [Duskloom](https://github.com/maximusmaximus/duskloom) | Draw, upload or snap a character and it becomes a pixel sprite, a puppet that follows your face and tilt, a soundtrack grown from its colours and your voice, and a dusk city you swing through with a paired phone. | [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft)<br>[shino369/live2d-from-image](https://github.com/shino369/live2d-from-image)<br>[earthtojake/swingverse](https://github.com/earthtojake/swingverse) | Building |
+
+---
+
+## 2026-12-16: Phaseloom
+
+> Draw lines that become looping voices, accept answering lines a companion sketches in your own hand, let the loops drift in and out of phase, and check every alignment for clashes before you perform and share the take.
+
+| | |
+| --- | --- |
+| Spec repo | [maximusmaximus/phaseloom](https://github.com/maximusmaximus/phaseloom) |
+| Spec version | 0.1.0 |
+| Source of the day | Top Product Research daily list, 2026-12-16 |
+| Build status | Not built yet |
+
+### Inspired by
+
+| Repo | One word | What we took from it |
+| --- | --- | --- |
+| [TianyuCodings/NanoSkydive](https://github.com/TianyuCodings/NanoSkydive) | **Loop** | One look, one short action from a closed grammar acted on at once, a point before acting, and a plan-first mode. |
+| [deonmenezes/hinge-skillAll](https://github.com/deonmenezes/hinge-skillAll) | **Hand** | Drafting in your own style from short local notes, with every draft reviewed by you and nothing automated. |
+| [builtin-pb/Lachesis](https://github.com/builtin-pb/Lachesis) | **Proof** | Checking every possible timing instead of a few, named failure classes, a stated error bound, and checking the model against real behaviour. |
+
+Also reviewed that day and not used:
+
+- [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM): Not an art, music or design project.
+- [Doortrosteal/makemkv-bluray-dvd-ripper](https://github.com/Doortrosteal/makemkv-bluray-dvd-ripper): Not creative work, no stated licence, and it ships keyword-stuffed files and a prebuilt binary, so it was not used.
+
+### Modules
+
+| Module | What it does |
+| --- | --- |
+| **Sketch** | Draw threads; each stroke loops as a voice snapped to a scale, pressure as loudness (pen pressure and tilt, camera trace). |
+| **Echo** | A companion proposes answering lines in your own hand as ghosts you accept, nudge or wave away (paired phone tap or flick). |
+| **Drift** | Slide, Rotate or Free processes move the loops in and out of phase on the audio clock (gyro, clap tempo). |
+| **Proof** | Checks every alignment for clashes, collisions, out-of-range notes and dead air, says if it was exhaustive or sampled, and suggests fixes. |
+| **Stage** | Perform the drift with a paired phone, record a take and share a card with an OG image (gyro, haptics). |
+| **Vault** | Keep threads, Hands, Pattern cards, proofs and takes, export .phase bundles, MIDI and SVG, and sync with Google sign-in. |
+
+### Builds
+
+Not built yet. When a coding agent builds this spec, it adds a row to the spec's [BUILT.md](https://github.com/maximusmaximus/phaseloom/blob/main/BUILT.md) and this index picks it up.
 
 ---
 

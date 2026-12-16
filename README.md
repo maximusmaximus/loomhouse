@@ -25,6 +25,23 @@ Every spec carries the same [standing rules](RULES.md): a one-word name, an "Ins
 
 <!-- SHOWCASE-START -->
 
+### Phaseloom (2026-12-16)
+
+> Draw lines that become looping voices, accept answering lines a companion sketches in your own hand, let the loops drift in and out of phase, and check every alignment for clashes before you perform and share the take.
+
+Spec: [maximusmaximus/phaseloom](https://github.com/maximusmaximus/phaseloom) · version 0.1.0 · build status: Not built yet
+
+| Module | What it does |
+| --- | --- |
+| **Sketch** | Draw threads; each stroke loops as a voice snapped to a scale, pressure as loudness (pen pressure and tilt, camera trace). |
+| **Echo** | A companion proposes answering lines in your own hand as ghosts you accept, nudge or wave away (paired phone tap or flick). |
+| **Drift** | Slide, Rotate or Free processes move the loops in and out of phase on the audio clock (gyro, clap tempo). |
+| **Proof** | Checks every alignment for clashes, collisions, out-of-range notes and dead air, says if it was exhaustive or sampled, and suggests fixes. |
+| **Stage** | Perform the drift with a paired phone, record a take and share a card with an OG image (gyro, haptics). |
+| **Vault** | Keep threads, Hands, Pattern cards, proofs and takes, export .phase bundles, MIDI and SVG, and sync with Google sign-in. |
+
+**Inspired by:** [TianyuCodings/NanoSkydive](https://github.com/TianyuCodings/NanoSkydive) (loop: one look, one short action from a closed grammar acted on at once, a point before acting, and a plan-first mode); [deonmenezes/hinge-skillAll](https://github.com/deonmenezes/hinge-skillAll) (hand: drafting in your own style from short local notes, with every draft reviewed by you and nothing automated); [builtin-pb/Lachesis](https://github.com/builtin-pb/Lachesis) (proof: checking every possible timing instead of a few, named failure classes, a stated error bound, and checking the model against real behaviour).
+
 ### Tressloom (2026-12-15)
 
 > Grow thousands of glowing strands on any form and comb, cut and curl them by hand, by voice or with a paired phone; they move with real physics, sing like plucked strings, and become a shareable portrait or loop.

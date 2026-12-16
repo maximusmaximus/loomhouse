@@ -6,6 +6,70 @@
   },
   "specs": [
     {
+      "date": "2026-12-16",
+      "name": "Phaseloom",
+      "repo": "maximusmaximus/phaseloom",
+      "specVersion": "0.1.0",
+      "concept": "Draw lines that become looping voices, accept answering lines a companion sketches in your own hand, let the loops drift in and out of phase, and check every alignment for clashes before you perform and share the take.",
+      "source": "Top Product Research daily list, 2026-12-16",
+      "inspiredBy": [
+        {
+          "repo": "TianyuCodings/NanoSkydive",
+          "word": "Loop",
+          "took": "One look, one short action from a closed grammar acted on at once, a point before acting, and a plan-first mode."
+        },
+        {
+          "repo": "deonmenezes/hinge-skillAll",
+          "word": "Hand",
+          "took": "Drafting in your own style from short local notes, with every draft reviewed by you and nothing automated."
+        },
+        {
+          "repo": "builtin-pb/Lachesis",
+          "word": "Proof",
+          "took": "Checking every possible timing instead of a few, named failure classes, a stated error bound, and checking the model against real behaviour."
+        }
+      ],
+      "alsoReviewed": [
+        {
+          "name": "Enterprise identity and gateway governance for people and AI agents",
+          "repo": "huizhi-ai/AI-IAM",
+          "why": "Not an art, music or design project."
+        },
+        {
+          "name": "A disc-ripping utility",
+          "repo": "Doortrosteal/makemkv-bluray-dvd-ripper",
+          "why": "Not creative work, no stated licence, and it ships keyword-stuffed files and a prebuilt binary, so it was not used."
+        }
+      ],
+      "modules": [
+        {
+          "name": "Sketch",
+          "summary": "Draw threads; each stroke loops as a voice snapped to a scale, pressure as loudness (pen pressure and tilt, camera trace)."
+        },
+        {
+          "name": "Echo",
+          "summary": "A companion proposes answering lines in your own hand as ghosts you accept, nudge or wave away (paired phone tap or flick)."
+        },
+        {
+          "name": "Drift",
+          "summary": "Slide, Rotate or Free processes move the loops in and out of phase on the audio clock (gyro, clap tempo)."
+        },
+        {
+          "name": "Proof",
+          "summary": "Checks every alignment for clashes, collisions, out-of-range notes and dead air, says if it was exhaustive or sampled, and suggests fixes."
+        },
+        {
+          "name": "Stage",
+          "summary": "Perform the drift with a paired phone, record a take and share a card with an OG image (gyro, haptics)."
+        },
+        {
+          "name": "Vault",
+          "summary": "Keep threads, Hands, Pattern cards, proofs and takes, export .phase bundles, MIDI and SVG, and sync with Google sign-in."
+        }
+      ],
+      "builds": []
+    },
+    {
       "date": "2026-12-15",
       "name": "Tressloom",
       "repo": "maximusmaximus/tressloom",
