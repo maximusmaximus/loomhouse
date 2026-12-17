@@ -6,9 +6,51 @@ Every spec this hub has generated, newest first. One entry per spec, with the da
 
 | Date | Spec | Concept | Inspired by | Build status |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | [Pickloom](https://github.com/maximusmaximus/pickloom) | Weave a cloth one pick at a time from four rival rows offered by hands that learn your taste through a tiny loom model you train in your browser, stop and steer the shuttle by voice mid-run, check every cell for faults, and hear the cloth play as music before you share it or take its draft to a real loom. | [xzx34/PaperDraw](https://github.com/xzx34/PaperDraw)<br>[kaicianflone/LoomNano](https://github.com/kaicianflone/LoomNano)<br>[jd-opensource/AnyDive](https://github.com/jd-opensource/AnyDive) | Not built yet |
 | 2026-12-16 | [Phaseloom](https://github.com/maximusmaximus/phaseloom) | Draw lines that become looping voices, accept answering lines a companion sketches in your own hand, let the loops drift in and out of phase, and check every alignment for clashes before you perform and share the take. | [TianyuCodings/NanoSkydive](https://github.com/TianyuCodings/NanoSkydive)<br>[deonmenezes/hinge-skillAll](https://github.com/deonmenezes/hinge-skillAll)<br>[builtin-pb/Lachesis](https://github.com/builtin-pb/Lachesis) | Not built yet |
 | 2026-12-15 | [Tressloom](https://github.com/maximusmaximus/tressloom) | Grow thousands of glowing strands on any form and comb, cut and curl them by hand, by voice or with a paired phone; they move with real physics, sing like plucked strings, and become a shareable portrait or loop. | [vibegameengine/mesh-2-hair](https://github.com/vibegameengine/mesh-2-hair)<br>[EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive)<br>[current/matter](https://github.com/current/matter) | Not built yet |
 | 2026-12-14 | [Duskloom](https://github.com/maximusmaximus/duskloom) | Draw, upload or snap a character and it becomes a pixel sprite, a puppet that follows your face and tilt, a soundtrack grown from its colours and your voice, and a dusk city you swing through with a paired phone. | [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft)<br>[shino369/live2d-from-image](https://github.com/shino369/live2d-from-image)<br>[earthtojake/swingverse](https://github.com/earthtojake/swingverse) | Building |
+
+---
+
+## 2026-12-17: Pickloom
+
+> Weave a cloth one pick at a time from four rival rows offered by hands that learn your taste through a tiny loom model you train in your browser, stop and steer the shuttle by voice mid-run, check every cell for faults, and hear the cloth play as music before you share it or take its draft to a real loom.
+
+| | |
+| --- | --- |
+| Spec repo | [maximusmaximus/pickloom](https://github.com/maximusmaximus/pickloom) |
+| Spec version | 0.1.0 |
+| Source of the day | Top Product Research daily list, 2026-12-17 |
+| Build status | Not built yet |
+
+### Inspired by
+
+| Repo | One word | What we took from it |
+| --- | --- | --- |
+| [xzx34/PaperDraw](https://github.com/xzx34/PaperDraw) | **Rivals** | Several makers draw the same thing independently and a person picks side by side, with reference figures as the standard, written preferences as guidance, remarks kept word for word and one proofreading pass after the pick. |
+| [kaicianflone/LoomNano](https://github.com/kaicianflone/LoomNano) | **Tiny** | A model small enough to train from scratch at home and run offline in a browser, where one leading character switches the task, measured by known-answer tests and bits per character. |
+| [jd-opensource/AnyDive](https://github.com/jd-opensource/AnyDive) | **Interrupt** | Real-time voice control you can interrupt, correct or continue: hold input the moment speech is detected locally, track exactly what was done, answer a read-only question and resume, and preview before control. |
+
+Also reviewed that day and not used:
+
+- [web-casa/divemakeup](https://github.com/web-casa/divemakeup): Not an art, music or design project; its licence file is a lightly reworded Apache 2.0 text that GitHub does not recognise, so the licence is flagged as unclear.
+- [nanomena/miai-riichi-viewer](https://github.com/nanomena/miai-riichi-viewer): A game-analysis tool, not creative work; licensed under CPAL-1.0, which GitHub does not recognise.
+
+### Modules
+
+| Module | What it does |
+| --- | --- |
+| **Warp** | Set shafts, threading, tie-up and colours; pull warp colours from yarn with the camera, on the device. |
+| **Weave** | Pick each row from four rival hands by tap, key, voice or paired phone, or Run the shuttle and hold it by speaking. |
+| **Teach** | Train a tiny loom model in the browser on your own cloths, with task letters for each hand and a bits-per-pick score. |
+| **Proof** | Check every cell for long floats, loose threads and unweavable lifts, with one-tap fixes. |
+| **Play** | Hear the cloth as music row by row, scrub with a paired phone, record a take. |
+| **Vault** | Keep cloths, swatches, taste cards and loom models; WIF and .pick export and import; sync after Google sign-in. |
+
+### Builds
+
+Not built yet. When a coding agent builds this spec, it adds a row to the spec's [BUILT.md](https://github.com/maximusmaximus/pickloom/blob/main/BUILT.md) and this index picks it up.
 
 ---
 

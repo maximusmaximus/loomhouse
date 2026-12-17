@@ -25,6 +25,23 @@ Every spec carries the same [standing rules](RULES.md): a one-word name, an "Ins
 
 <!-- SHOWCASE-START -->
 
+### Pickloom (2026-12-17)
+
+> Weave a cloth one pick at a time from four rival rows offered by hands that learn your taste through a tiny loom model you train in your browser, stop and steer the shuttle by voice mid-run, check every cell for faults, and hear the cloth play as music before you share it or take its draft to a real loom.
+
+Spec: [maximusmaximus/pickloom](https://github.com/maximusmaximus/pickloom) · version 0.1.0 · build status: Not built yet
+
+| Module | What it does |
+| --- | --- |
+| **Warp** | Set shafts, threading, tie-up and colours; pull warp colours from yarn with the camera, on the device. |
+| **Weave** | Pick each row from four rival hands by tap, key, voice or paired phone, or Run the shuttle and hold it by speaking. |
+| **Teach** | Train a tiny loom model in the browser on your own cloths, with task letters for each hand and a bits-per-pick score. |
+| **Proof** | Check every cell for long floats, loose threads and unweavable lifts, with one-tap fixes. |
+| **Play** | Hear the cloth as music row by row, scrub with a paired phone, record a take. |
+| **Vault** | Keep cloths, swatches, taste cards and loom models; WIF and .pick export and import; sync after Google sign-in. |
+
+**Inspired by:** [xzx34/PaperDraw](https://github.com/xzx34/PaperDraw) (rivals: several makers draw the same thing independently and a person picks side by side, with reference figures as the standard, written preferences as guidance, remarks kept word for word and one proofreading pass after the pick); [kaicianflone/LoomNano](https://github.com/kaicianflone/LoomNano) (tiny: a model small enough to train from scratch at home and run offline in a browser, where one leading character switches the task, measured by known-answer tests and bits per character); [jd-opensource/AnyDive](https://github.com/jd-opensource/AnyDive) (interrupt: real-time voice control you can interrupt, correct or continue: hold input the moment speech is detected locally, track exactly what was done, answer a read-only question and resume, and preview before control).
+
 ### Phaseloom (2026-12-16)
 
 > Draw lines that become looping voices, accept answering lines a companion sketches in your own hand, let the loops drift in and out of phase, and check every alignment for clashes before you perform and share the take.
@@ -59,24 +76,7 @@ Spec: [maximusmaximus/tressloom](https://github.com/maximusmaximus/tressloom) ·
 
 **Inspired by:** [vibegameengine/mesh-2-hair](https://github.com/vibegameengine/mesh-2-hair) (strands: strand curves grown from painted zones and root-flow markers, sculpt brushes and live inextensible strand physics on WebGPU); [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) (voice: talking to the screen with on-device speech, a show-me pointer before acting, and asking when confidence is low); [current/matter](https://github.com/current/matter) (remote: pairing a phone or browser with a link as a companion surface, and questions shown first as lettered answer cards).
 
-### Duskloom (2026-12-14)
-
-> Draw, upload or snap a character and it becomes a pixel sprite, a puppet that follows your face and tilt, a soundtrack grown from its colours and your voice, and a dusk city you swing through with a paired phone.
-
-Spec: [maximusmaximus/duskloom](https://github.com/maximusmaximus/duskloom) · version 0.1.1 · build status: Building
-
-| Module | What it does |
-| --- | --- |
-| **Atelier** | Draw, upload or snap a character and get a clean pixel sprite sheet (camera). |
-| **Puppet** | Rig the character so it blinks, turns its head and follows you (camera, gyro). |
-| **Score** | Grow a generative soundtrack from the character's colours and your voice (mic, motion). |
-| **Skyline** | Swing the character through a painted city at sunset, best on desktop with a paired phone (gyro, touch). |
-| **Postcard** | Freeze a moment into a shareable card, still or loop, with an OG image. |
-| **Vault** | Keep, reuse, export and sync everything, with Google sign-in for the cloud. |
-
-**Inspired by:** [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) (sprites: pose-driven pixel characters, grid extraction and auto-mirrored sprite sheets); [shino369/live2d-from-image](https://github.com/shino369/live2d-from-image) (puppets: turning one illustration into a rigged, expressive avatar with motion checks); [earthtojake/swingverse](https://github.com/earthtojake/swingverse) (swinging: a painted, shader-lit city at sunset that you move through with momentum).
-
-Every spec, with its inspiration and build status, is in [SPECS.md](SPECS.md) and [specs.json](specs.json).
+And 1 more in [SPECS.md](SPECS.md).
 
 <!-- SHOWCASE-END -->
 

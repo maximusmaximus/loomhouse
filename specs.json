@@ -6,6 +6,70 @@
   },
   "specs": [
     {
+      "date": "2026-12-17",
+      "name": "Pickloom",
+      "repo": "maximusmaximus/pickloom",
+      "specVersion": "0.1.0",
+      "concept": "Weave a cloth one pick at a time from four rival rows offered by hands that learn your taste through a tiny loom model you train in your browser, stop and steer the shuttle by voice mid-run, check every cell for faults, and hear the cloth play as music before you share it or take its draft to a real loom.",
+      "source": "Top Product Research daily list, 2026-12-17",
+      "inspiredBy": [
+        {
+          "repo": "xzx34/PaperDraw",
+          "word": "Rivals",
+          "took": "Several makers draw the same thing independently and a person picks side by side, with reference figures as the standard, written preferences as guidance, remarks kept word for word and one proofreading pass after the pick."
+        },
+        {
+          "repo": "kaicianflone/LoomNano",
+          "word": "Tiny",
+          "took": "A model small enough to train from scratch at home and run offline in a browser, where one leading character switches the task, measured by known-answer tests and bits per character."
+        },
+        {
+          "repo": "jd-opensource/AnyDive",
+          "word": "Interrupt",
+          "took": "Real-time voice control you can interrupt, correct or continue: hold input the moment speech is detected locally, track exactly what was done, answer a read-only question and resume, and preview before control."
+        }
+      ],
+      "alsoReviewed": [
+        {
+          "name": "A desktop visual tutor and computer-use agent",
+          "repo": "web-casa/divemakeup",
+          "why": "Not an art, music or design project; its licence file is a lightly reworded Apache 2.0 text that GitHub does not recognise, so the licence is flagged as unclear."
+        },
+        {
+          "name": "A viewer for a Riichi Mahjong AI",
+          "repo": "nanomena/miai-riichi-viewer",
+          "why": "A game-analysis tool, not creative work; licensed under CPAL-1.0, which GitHub does not recognise."
+        }
+      ],
+      "modules": [
+        {
+          "name": "Warp",
+          "summary": "Set shafts, threading, tie-up and colours; pull warp colours from yarn with the camera, on the device."
+        },
+        {
+          "name": "Weave",
+          "summary": "Pick each row from four rival hands by tap, key, voice or paired phone, or Run the shuttle and hold it by speaking."
+        },
+        {
+          "name": "Teach",
+          "summary": "Train a tiny loom model in the browser on your own cloths, with task letters for each hand and a bits-per-pick score."
+        },
+        {
+          "name": "Proof",
+          "summary": "Check every cell for long floats, loose threads and unweavable lifts, with one-tap fixes."
+        },
+        {
+          "name": "Play",
+          "summary": "Hear the cloth as music row by row, scrub with a paired phone, record a take."
+        },
+        {
+          "name": "Vault",
+          "summary": "Keep cloths, swatches, taste cards and loom models; WIF and .pick export and import; sync after Google sign-in."
+        }
+      ],
+      "builds": []
+    },
+    {
       "date": "2026-12-16",
       "name": "Phaseloom",
       "repo": "maximusmaximus/phaseloom",
